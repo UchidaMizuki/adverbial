@@ -1,3 +1,7 @@
+# adverbial (development version)
+
+* Updated the maintainer email address to dev@uchidamizuki.com.
+
 # adverbial 0.2.1
 
 * Fixed a bug in printing `adverbial_object_step_by_step`.
